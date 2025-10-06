@@ -1,0 +1,204 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "title": "Paneer Butter Masala",
+      "readyInMinutes": 35,
+      "servings": 4,
+      "image": "https://spoonacular.com/recipeImages/715538-312x231.jpg",
+      "ingredients": [
+        "200g paneer",
+        "2 onions",
+        "2 tomatoes",
+        "2 tbsp butter",
+        "1 tsp garam masala",
+        "1/2 cup cream"
+      ],
+      "instructions": [
+        "Heat butter in a pan, sauté onions and tomatoes.",
+        "Blend into a paste.",
+        "Cook paste with spices and cream.",
+        "Add paneer cubes and simmer for 5 minutes."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Shahi Paneer",
+      "readyInMinutes": 40,
+      "servings": 3,
+      "image": "https://spoonacular.com/recipeImages/716429-312x231.jpg",
+      "ingredients": [
+        "200g paneer",
+        "1/4 cup cashews",
+        "2 onions",
+        "2 tomatoes",
+        "1/2 cup cream",
+        "2 tbsp ghee"
+      ],
+      "instructions": [
+        "Soak cashews and blend into paste.",
+        "Cook onions and tomatoes into a gravy.",
+        "Add cashew paste and cream.",
+        "Add paneer cubes, simmer 10 minutes."
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Paneer Tikka",
+      "readyInMinutes": 25,
+      "servings": 2,
+      "image": "https://spoonacular.com/recipeImages/716408-312x231.jpg",
+      "ingredients": [
+        "200g paneer cubes",
+        "1 cup curd",
+        "1 tsp red chili powder",
+        "1 tsp turmeric",
+        "1 tsp garam masala"
+      ],
+      "instructions": [
+        "Mix curd with spices to make marinade.",
+        "Coat paneer cubes and marinate 30 minutes.",
+        "Grill or pan-fry until golden."
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Palak Paneer",
+      "readyInMinutes": 30,
+      "servings": 4,
+      "image": "https://spoonacular.com/recipeImages/715447-312x231.jpg",
+      "ingredients": [
+        "200g paneer",
+        "2 cups spinach",
+        "2 onions",
+        "2 tomatoes",
+        "2 green chilies",
+        "1 tbsp ghee"
+      ],
+      "instructions": [
+        "Blanch spinach and blend into puree.",
+        "Sauté onions, tomatoes, chilies.",
+        "Add spinach puree and spices.",
+        "Add paneer cubes and cook for 5 minutes."
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Paneer Bhurji",
+      "readyInMinutes": 20,
+      "servings": 2,
+      "image": "https://spoonacular.com/recipeImages/644387-312x231.jpg",
+      "ingredients": [
+        "200g grated paneer",
+        "2 onions",
+        "2 tomatoes",
+        "2 green chilies",
+        "1 tsp cumin"
+      ],
+      "instructions": [
+        "Heat oil, add cumin, onions, and tomatoes.",
+        "Add chilies and spices.",
+        "Add grated paneer and mix well.",
+        "Cook for 5 minutes and serve hot."
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Chilli Paneer",
+      "readyInMinutes": 25,
+      "servings": 2,
+      "image": "https://spoonacular.com/recipeImages/636589-312x231.jpg",
+      "ingredients": [
+        "200g paneer cubes",
+        "1 onion",
+        "1 capsicum",
+        "2 tbsp soy sauce",
+        "1 tbsp vinegar",
+        "1 tsp chili sauce"
+      ],
+      "instructions": [
+        "Fry paneer cubes until golden.",
+        "Sauté onion and capsicum.",
+        "Add sauces and spices.",
+        "Mix in fried paneer and toss well."
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Paneer Do Pyaza",
+      "readyInMinutes": 30,
+      "servings": 3,
+      "image": "https://spoonacular.com/recipeImages/652934-312x231.jpg",
+      "ingredients": [
+        "200g paneer",
+        "2 large onions",
+        "2 tomatoes",
+        "1 tsp ginger-garlic paste",
+        "1 tsp garam masala"
+      ],
+      "instructions": [
+        "Fry onions till golden.",
+        "Add tomatoes and ginger-garlic paste.",
+        "Cook until gravy thickens.",
+        "Add paneer cubes and garam masala."
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Kadai Paneer",
+      "readyInMinutes": 32,
+      "servings": 4,
+      "image": "https://spoonacular.com/recipeImages/660306-312x231.jpg",
+      "ingredients": [
+        "200g paneer",
+        "2 onions",
+        "2 tomatoes",
+        "1 capsicum",
+        "2 tsp kadai masala"
+      ],
+      "instructions": [
+        "Sauté onions, tomatoes, and capsicum.",
+        "Add kadai masala and spices.",
+        "Add paneer cubes and cook 8 minutes."
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Paneer Pakora",
+      "readyInMinutes": 18,
+      "servings": 2,
+      "image": "https://spoonacular.com/recipeImages/658509-312x231.jpg",
+      "ingredients": [
+        "200g paneer cubes",
+        "1 cup besan (gram flour)",
+        "1 tsp chili powder",
+        "1/2 tsp turmeric",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Make a batter with besan, spices, and water.",
+        "Dip paneer cubes into batter.",
+        "Deep fry until golden and crispy."
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Achari Paneer",
+      "readyInMinutes": 27,
+      "servings": 3,
+      "image": "https://spoonacular.com/recipeImages/633089-312x231.jpg",
+      "ingredients": [
+        "200g paneer",
+        "2 tbsp pickle masala",
+        "2 onions",
+        "2 tomatoes",
+        "2 tbsp oil"
+      ],
+      "instructions": [
+        "Heat oil and fry onions, tomatoes.",
+        "Add pickle masala and spices.",
+        "Add paneer cubes and cook 5–7 minutes."
+      ]
+    }
+  ]
+}
